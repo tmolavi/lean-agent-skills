@@ -45,4 +45,17 @@ sources:
       skill-miner turns your own session history into skills;
       skill-generalizer/skill-personalizer keep the set lean and personal.
 
+  - repo: tmolavi/mcp-agent-skills-hub
+    mode: pick
+    subdir: skills
+    skills:
+      - spec-driven-development
+      - doubt-driven-development
+      - constraint-driven-development
+      - anti-rationalization-rules
+    reason: >
+      High-rigor software engineering skills inspired by addyosmani/agent-skills
+      and adapted for Molavi Agentic OS: spec-first decomposition, adversarial
+      doubt review, boundary invariants, and zero-hallucination verification.
+
 rules_template: templates/AGENTS.md
